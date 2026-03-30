@@ -1,0 +1,5 @@
+/* App.css — intentionally empty.
+   All application styles are defined in index.css using global classes
+   (.custom-input, .custom-button, .glass-panel) and CSS variables.
+   This file is kept to avoid any stale imports causing build errors.
+*/

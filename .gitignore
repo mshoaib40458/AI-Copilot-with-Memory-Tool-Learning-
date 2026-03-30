@@ -1,0 +1,19 @@
+# Universal ignores
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Project specific
+backend/faiss_index/
+backend/uploads/
+backend/*.db
+*.log
+test_*.py
+scratch_*.py

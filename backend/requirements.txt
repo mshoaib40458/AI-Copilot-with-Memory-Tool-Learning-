@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+langgraph
+faiss-cpu
+sentence-transformers
+pypdf
+pydantic
+python-dotenv
+python-multipart
+requests
+slowapi

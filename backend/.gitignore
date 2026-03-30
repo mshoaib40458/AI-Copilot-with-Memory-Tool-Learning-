@@ -1,0 +1,32 @@
+# Environment secrets — never commit
+.env
+.env.*
+
+# Database
+*.db
+*.sqlite
+
+# Uploaded files (transient, not tracked)
+uploads/
+
+# FAISS vector index (regenerated from documents)
+faiss_index/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Test scripts
+test_*.py
+scratch_*.py
+*.log
